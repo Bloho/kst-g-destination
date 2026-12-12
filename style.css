@@ -11,4 +11,8 @@ body {
   margin: 0;
   font-family: "Neue Montreal", Arial, sans-serif;
   font-weight: 600;
-  color: #14141
+  color: #141414;
+}
+
+main {
+  --edge: 1.953125vw;
