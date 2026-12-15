@@ -1,18 +1,1 @@
-@font-face {
-  font-family: "Neue Montreal";
-  src: url("fonts/PPNeueMontreal-Semibold.otf") format("opentype");
-  font-weight: 600;
-  font-display: swap;
-}
-
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  font-family: "Neue Montreal", Arial, sans-serif;
-  font-weight: 600;
-  color: #141414;
-}
-
-main {
-  --edge: 1.953125vw;
+nil
